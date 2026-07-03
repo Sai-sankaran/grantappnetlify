@@ -1,0 +1,6 @@
+{
+  "name": "Corporate AI Submission Portal",
+  "description": "An enterprise-grade submission portal for corporate AI initiatives, featuring secure user registration, form submission, real-time status tracking, and a comprehensive administrative review history dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
